@@ -10,7 +10,7 @@ const askGemini = async (req, res) => {
         console.log("3. Sending request to Gemini...");
 
         const response = await ai.models.generateContent({
-            model: "gemini-3.8-flash",
+            model: "gemini-3.5-flash-lite",
             contents: question
         });
 
